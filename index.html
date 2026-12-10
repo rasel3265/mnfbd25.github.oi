@@ -1,31 +1,166 @@
 <!DOCTYPE html>
-<html>
+<html lang="bn">
 <head>
-<title>মানবতার নীড় ফাউন্ডেশন</title>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MNFBD - মানবতার নীড ফাউন্ডেশন</title>
 <style>
-body{margin:0;font-family:sans-serif;text-align:center;background:#f5f5f5}
-.header{background:#0a7a42;color:white;padding:40px 20px}
-.header h1{font-size:32px;margin:0}
-.header p{font-size:18px}
-.box{background:white;margin:20px;padding:20px;border-radius:15px}
-.btn{display:inline-block;background:#e63946;color:white;padding:15px 30px;font-size:22px;text-decoration:none;border-radius:50px;margin-top:10px}
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif; margin:0; background:#f2f2f2; color:#222}
+.header{background:linear-gradient(135deg,#0a7a42,#00b894); color:white; padding:40px 15px; text-align:center}
+.header h1{margin:0; font-size:32px; line-height:1.4}
+.header p{font-size:16px; line-height:1.6}
+.btn{display:inline-block; background:#ffcc00; color:#000; padding:13px 26px; border-radius:30px; font-weight:bold; text-decoration:none; margin:6px; font-size:16px}
+.menu{background:white; padding:12px; text-align:center; position:sticky; top:0; box-shadow:0 2px 10px #ddd; z-index:10}
+.menu a{margin:0 5px; text-decoration:none; color:#0a7a42; font-weight:bold; font-size:14px}
+.section{background:white; margin:15px; padding:25px; border-radius:16px; box-shadow:0 2px 10px #ddd}
+.section h2{color:#0a7a42; margin-top:0; border-bottom:2px solid #eee; padding-bottom:10px}
+.greenbox{background:#0a7a42; color:white; padding:20px; border-radius:16px; text-align:center; margin:15px}
+input,select,textarea{width:100%; padding:12px; margin:8px 0; border:1px solid #ccc; border-radius:10px; font-size:16px}
+.sendbtn{width:100%; background:#25D366; color:white; border:none; padding:14px; border-radius:10px; font-size:18px; font-weight:bold; cursor:pointer}
+.sendbtn2{width:100%; background:#0a7a42; color:white; border:none; padding:14px; border-radius:10px; font-size:18px; font-weight:bold; cursor:pointer}
+.donate-box{background:#fff3cd; border:2px dashed #ff9800; padding:20px; border-radius:16px; text-align:center}
+.num{font-size:26px; font-weight:bold; background:white; padding:12px; border-radius:10px; margin:10px 0}
+.grid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.card{background:#f9f9f9; padding:15px; border-radius:12px; text-align:center; font-weight:bold}
+.footer{background:#222; color:white; padding:25px; text-align:center; font-size:14px; line-height:1.7}
 </style>
 </head>
 <body>
-<div class="header">
-<h1>মানবতার নীড় ফাউন্ডেশন</h1>
-<p>মানুষ মানুষের জন্য, জীবন জীবনের জন্য</p>
+
+<div class="header" id="home">
+<h1>🤝 মানবতার নীড ফাউন্ডেশন<br>এর পক্ষ থেকে কার্যক্রম</h1>
+<p>গ্রাম: পূর্ব কলিমপুর, জয়নগর হাট, নোয়াখালী, বাংলাদেশ<br>অসহায় মানুষের পাশে, মানবতার সাথে</p>
+<a class="btn" href="#donate">❤️ দান করুন</a>
+<a class="btn" href="#member" style="background:white">👥 সদস্য হোন</a>
 </div>
-<div class="box">
-<h2>আপনার দান, কারো মুখের হাসি ❤️</h2>
-<p>আপনার ১০০ টাকা দানও একজন অসহায় মানুষের একবেলার খাবার হতে পারে।</p>
-<a class="btn" href="https://bit.ly/mnfbd25">দান করুন (Donate)</a>
+
+<div class="menu">
+<a href="#home">Home</a> |
+<a href="#member">Our Member</a> |
+<a href="#contact">Contact</a> |
+<a href="#policy">Our Policy</a> |
+<a href="#activities">Our Activities</a> |
+<a href="#about">About Us</a>
 </div>
-<div class="box">
-<h2>আমরা কি করি?</h2>
-<p>✅ অসুস্থ মানুষের চিকিৎসা<br>✅ গরিব মেয়ের বিয়ে<br>✅ এতিম ও বিধবাদের খাবার</p>
+
+<div class="section" id="about">
+<h2>আমাদের পরিচিতি..</h2>
+<p>মানবতার নীড ফাউন্ডেশন (MNFBD) একটি মানবিক ও অলাভজনক সংগঠন। আমরা অসহায়, গরিব ও বিপদে থাকা মানুষের পাশে দাঁড়ানোর জন্য কাজ করি।</p>
+<p>আমাদের বিশ্বাস - মানুষ মানুষের জন্য। ছোট্ট একটি সাহায্যই কারো জীবনে বড় পরিবর্তন আনতে পারে।</p>
 </div>
-<p>© 2026 মানবতার নীড় ফাউন্ডেশন</p>
+
+<div class="section">
+<h2>আমাদের লক্ষ্য ও উদ্দেশ্য..</h2>
+<p>✅ অসহায় মানুষকে খাবার দেওয়া<br><br>
+✅ গরিব শিশুদের শিক্ষায় সাহায্য করা<br><br>
+✅ অসুস্থ মানুষের চিকিৎসায় সাহায্য করা<br><br>
+✅ শীত, বন্যা ও বিপদে মানুষের পাশে থাকা<br><br>
+✅ সমাজে মানবতা ও ভালোবাসা ছড়িয়ে দেওয়া</p>
+</div>
+
+<div class="section" id="activities">
+<h2>আমাদের কাজ সম্পর্কে.. / আমাদের কার্যক্রম</h2>
+<div class="grid">
+<div class="card">🍲<br>খাদ্য সহায়তা<br><small>গরিবদের মাঝে খাবার বিতরণ</small></div>
+<div class="card">👕<br>বস্ত্র বিতরণ<br><small>শীত ও ঈদে কাপড় বিতরণ</small></div>
+<div class="card">🩺<br>চিকিৎসা সাহায্য<br><small>অসুস্থদের চিকিৎসা খরচ</small></div>
+<div class="card">📚<br>শিক্ষা সাহায্য<br><small>শিশুদের পড়াশোনায় সাহায্য</small></div>
+</div>
+<p style="margin-top:15px">আমরা নিয়মিত মাঠে গিয়ে সরাসরি মানুষের হাতে সাহায্য পৌঁছে দেই। আপনার দান সরাসরি অসহায় মানুষের কাছে যায়।</p>
+</div>
+
+<div class="greenbox">
+<h2 style="margin:0">আপনার দান, কারো মুখের হাসি।</h2>
+<p>আপনার ছোট্ট দান বদলে দিতে পারে একটি জীবন।</p>
+<a class="btn" href="#donate">এখনই দান করুন</a>
+</div>
+
+<div class="section" id="donate">
+<h2>❤️ আপনার দান - ডোনেশন ফর্ম</h2>
+<p>দান করার পর ফর্মটি পূরণ করুন, সরাসরি আমাদের WhatsApp এ চলে যাবে।</p>
+<input type="text" id="dName" placeholder="আপনার নাম">
+<input type="text" id="dPhone" placeholder="আপনার মোবাইল নাম্বার">
+<select id="dMethod"><option value="বিকাশ">বিকাশ</option><option value="নগদ">নগদ</option><option value="রকেট">রকেট</option></select>
+<input type="text" id="dAmount" placeholder="কত টাকা দান করেছেন? যেমন: 500">
+<input type="text" id="dTrx" placeholder="TrxID (যদি থাকে)">
+<button class="sendbtn" onclick="sendDonate()">WhatsApp এ পাঠান</button>
+
+<div class="donate-box" style="margin-top:20px">
+<h2 style="color:#d35400; border:none">দান করার নাম্বার</h2>
+<p><b>বিকাশ (পার্সোনাল)</b></p><div class="num">01XXXXXXXXX</div>
+<p><b>নগদ (পার্সোনাল)</b></p><div class="num">01XXXXXXXXX</div>
+<p><b>রকেট</b></p><div class="num">01XXXXXXXXX</div>
+</div>
+</div>
+
+<div class="section">
+<h2>🙏 অসহায়দের জন্য আবেদন করুন</h2>
+<p>আপনার আশেপাশে যদি কোনো অসহায় মানুষ থাকে, যার সাহায্য দরকার, তাহলে নিচের ফর্মটি পূরণ করুন। আমরা চেষ্টা করবো তার পাশে দাঁড়াতে।</p>
+<input type="text" id="hName" placeholder="অসহায় ব্যক্তির নাম">
+<input type="text" id="hPhone" placeholder="যোগাযোগের নাম্বার">
+<textarea id="hProblem" rows="3" placeholder="কি সমস্যা? যেমন: খাবার নাই, চিকিৎসা দরকার..."></textarea>
+<button class="sendbtn2" onclick="sendHelp()">সাহায্যের জন্য আবেদন করুন</button>
+</div>
+
+<div class="section" id="member">
+<h2>👥 Our Member - সদস্য হওয়ার ফর্ম</h2>
+<input type="text" id="mName" placeholder="আপনার পুরো নাম">
+<input type="text" id="mPhone" placeholder="মোবাইল নাম্বার">
+<input type="text" id="mAddress" placeholder="ঠিকানা / জেলা">
+<select id="mWork"><option value="স্বেচ্ছাসেবক হতে চাই">স্বেচ্ছাসেবক হতে চাই</option><option value="দান করতে চাই">দান করতে চাই</option><option value="দুটোই করতে চাই">দুটোই করতে চাই</option></select>
+<button class="sendbtn2" onclick="sendMember()">সদস্য হতে আবেদন করুন</button>
+</div>
+
+<div class="section">
+<h2>💬 আপনার মতামত আমাদের কাছে..</h2>
+<p>আমাদের কাজ নিয়ে আপনার মতামত দিন। আপনার মতামত আমাদের আরো ভালো কাজ করতে সাহায্য করবে।</p>
+<input type="text" id="oName" placeholder="আপনার নাম">
+<textarea id="oMsg" rows="4" placeholder="আপনার মতামত লিখুন..."></textarea>
+<button class="sendbtn" onclick="sendOpinion()">মতামত পাঠান</button>
+</div>
+
+<div class="section" id="policy">
+<h2>📜 Our Policy - আমাদের নীতিমালা</h2>
+<p>1. আপনার দেওয়া প্রতিটি টাকা সঠিক জায়গায় ব্যবহার করা হবে।<br><br>
+2. কোনো দান কখনো অপচয় করা হবে না।<br><br>
+3. সকল সদস্য সৎ ও মানবিকভাবে কাজ করবে।<br><br>
+4. কারো ধর্ম, দল বা পরিচয় দেখে সাহায্য করা হবে না - সবাই মানুষ।<br><br>
+5. দানের হিসাব সৎভাবে রাখা হবে।<br><br>
+6. অসহায় মানুষের সম্মান রক্ষা করে সাহায্য করা হবে।</p>
+</div>
+
+<div class="section" id="contact">
+<h2>📞 Contact - যোগাযোগ</h2>
+<p>📱 WhatsApp: 01XXXXXXXXX<br>
+📘 Facebook: MNFBD<br>
+📍 ঠিকানা: পূর্ব কলিমপুর, জয়নগর হাট, নোয়াখালী, বাংলাদেশ</p>
+</div>
+
+<div class="footer">
+<b>মানবতার নীড ফাউন্ডেশন - MNFBD</b><br>
+আমরা সবাই মিলে মানবতার পাশে থাকি<br><br>
+Copyright © 2026 Manobotar Need Foundation - All rights reserved.
+</div>
+
+<script>
+var WHATSAPP_NUMBER = "8801XXXXXXXXX";
+function sendDonate(){
+var msg = "❤️ নতুন ডোনেশন%0A%0Aনাম: " + document.getElementById('dName').value + "%0Aমোবাইল: " + document.getElementById('dPhone').value + "%0Aমাধ্যম: " + document.getElementById('dMethod').value + "%0Aটাকা: " + document.getElementById('dAmount').value + "%0ATrxID: " + document.getElementById('dTrx').value;
+window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + msg);
+}
+function sendMember(){
+var msg = "👥 নতুন সদস্য হতে চায়%0A%0Aনাম: " + document.getElementById('mName').value + "%0Aমোবাইল: " + document.getElementById('mPhone').value + "%0Aঠিকানা: " + document.getElementById('mAddress').value + "%0Aআগ্রহ: " + document.getElementById('mWork').value;
+window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + msg);
+}
+function sendOpinion(){
+var msg = "💬 নতুন মতামত%0A%0Aনাম: " + document.getElementById('oName').value + "%0Aমতামত: " + document.getElementById('oMsg').value;
+window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + msg);
+}
+function sendHelp(){
+var msg = "🙏 অসহায়দের জন্য আবেদন%0A%0Aনাম: " + document.getElementById('hName').value + "%0Aযোগাযোগ: " + document.getElementById('hPhone').value + "%0Aসমস্যা: " + document.getElementById('hProblem').value;
+window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + msg);
+}
+</script>
 </body>
 </html>
